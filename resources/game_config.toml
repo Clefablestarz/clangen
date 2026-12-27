@@ -59,7 +59,7 @@ dev_tools = false
   neg_rel_change_multiplier = 1
 
   # base 1/chance of a romance interaction with another cat, when a cat has a mate
-  chance_romance_not_mate = 15
+  chance_romance_not_mate = 8
 
   # set to True if deputies should be more likely to have negative rel events with the leader
   deputy_to_leader_neg_buff = false
@@ -125,7 +125,7 @@ dev_tools = false
   outsider_litter_mates_chance = 0.1
 
   # maximum age difference allowed for cats to be romantic with each other
-  age_range = 40
+  age_range = 25
 
   # if true, disables the same-age group check
   override_same_age_group = false
@@ -134,12 +134,12 @@ dev_tools = false
   chance_fulfilled_condition = 5
 
   # 1/chance of becoming mates, triggers with friends_to_lover (has to be a high number because many relationships are checked each moon)
-  chance_friends_to_lovers = 130
+  chance_friends_to_lovers = 120
 
   # chance to approach grieving cat
   [mates.approach_grief]
     # base chance percentage (20%)
-    chance = 0.2
+    chance = 0.9
     # amount removed from base chance for each facet threshold reached: aggression > 8, lawfulness < 8, sociability < 8
     facet_influence = 0.1
     # loving and oblivious get a little bonus cus they feel especially fitting
@@ -399,14 +399,14 @@ dev_tools = false
   kit_seasons = ["Newleaf", "Greenleaf", "Leaf-fall", "Leaf-bare"]
 
   # cooldown for cats getting pregnant that applies after giving birth
-  birth_cooldown = 6
+  birth_cooldown = 9
 
   # 1/chance of kits, relationship and other factors will influence this chance. modded_ is used with modded litters
   primary_chance_mated = 80
   modded_primary_chance_mated = 60
 
   # 1/chance of kits, relationship and other factors will influence this chance. modded_ is used with modded litters
-  primary_chance_unmated = 130
+  primary_chance_unmated = 85
   modded_primary_chance_unmated = 100
 
   # 1/chance that a mated cat has an affair
@@ -560,7 +560,7 @@ dev_tools = false
 
 [cat_generation]
   # base 1/chance that a cat will generate with a permanent condition. gets modified further in code
-  base_permanent_condition = 90
+  base_permanent_condition = 50
 
   # kittypets will have a higher chance of having many rarer genes, even if not purebred
   kittypet_gene_boost = false
@@ -575,8 +575,8 @@ dev_tools = false
   # determines which list outsiders pull from: silly_names, human_names, loner_names, or normal_prefixes
   # number / total for each control
 
-  kittypet = [30, 50, 10, 10]
-  loner = [5, 15, 50, 30]
+  kittypet = [50, 30, 10, 10]
+  loner = [15, 15, 40, 30]
   rogue = [3, 7, 35, 55]
   clancat = [10, 10, 20, 40]
 
@@ -622,23 +622,23 @@ dev_tools = false
   baby_modifier = -20
 
   # modifies accessory chance based on if cat is a senior or senior adult
-  elder_modifier = 20
+  elder_modifier = -20
 
   # modifies accessory chance based on if cat has "happy" traits
   happy_trait_modifier = -30
 
   # modifies accessory chance based on if cat has "grumpy" traits
-  grumpy_trait_modifier = 30
+  grumpy_trait_modifier = 10
 
   # modifies accessory chance based on if cat had a ceremony
   ceremony_modifier = -20
 
   # modifies accessory chance based on if cat already has at least one other accessory
-  multiple_acc_modifier = 50
+  multiple_acc_modifier = 20
 
 [transition_related]
   # base 1/chance that a cat will trans their gender
-  base_trans_chance = 256
+  base_trans_chance = 50
 
   # modifiers for transitioning add or subtract from chance IN THE DENOMINATOR 
   #   i.e. 1/(chance + adolescent_modifier + older_modifier)
@@ -718,7 +718,7 @@ dev_tools = false
 
 [retirement]
   # max 1/chance for old leaders to retire if enabled
-  max_leader_retire_chance = 100
+  max_leader_retire_chance = 50
 
   # max 1/chance for old healers to retire if enabled
   max_healer_retire_chance = 10
@@ -730,7 +730,7 @@ dev_tools = false
   max_queen_retire_chance = 25
 
   # cats may retire once they reach the min age, and will automatically retire if over 25 moons above it
-  min_retirement_age = 115
+  min_retirement_age = 105
 
 [lost_cat]
   # 1/chance that a lost cat will return on their own
@@ -793,7 +793,7 @@ dev_tools = false
   small_clan_threshold = 20
 
   # base 1/chance for a romance patrol. gets modified further in code
-  chance_of_romance_patrol = 16
+  chance_of_romance_patrol = 12
 
   [patrol_generation.debug_ensure]
     # forces patrol with this id to occur, assuming it's possible by constraints
@@ -996,10 +996,10 @@ dev_tools = false
 
 [clan_creation]
   # Set this to -1 for it to be infinite
-  rerolls = 3 
+  rerolls = -1 
   
   # other clans will start with a random relation between the two numbers
-  starting_clan_relation = [8, 12]
+  starting_clan_relation = [0, 12]
 
   # If true, boosts the chance of rarer genes and breeds for founding cats
   use_special_roller = true
